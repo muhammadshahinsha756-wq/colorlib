@@ -1,0 +1,73 @@
+.logotext {
+    color: #563d7c;
+}
+
+nav {
+    background-color: white;
+}
+
+.main {
+    background-color: #563d7c;
+    min-height: 420px;
+    color: white;
+}
+
+.main h1 {
+    font-size: 100px;
+}
+
+.text {
+    color: #563d7c;
+}
+
+.inner {
+    background-color: #563d7c;
+    border-radius: 12px;
+   
+}
+
+.card {
+    transition: all 0.2s ease;
+    
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow:  10px 10px rgba(0, 0, 0, 0.14);
+}
+
+.buttonn {
+    background-color: #563d7c;
+    color: white;
+    border: none;
+}
+
+.buttonn:hover {
+    background-color: #3d2b5a;
+    color: white;
+}
+
+.last {
+    background-color: #563d7c;
+    min-height: 280px;
+    color: white;
+}
+
+.footer {
+    background-color: #1a1a2e;
+    min-height: 380px;
+    height: auto;
+}
+
+.term {
+    border-top: 1px solid rgb(83, 83, 83);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.navbar{
+    position:sticky;
+    top:0;
+       z-index: 1000;
+
+
+}
